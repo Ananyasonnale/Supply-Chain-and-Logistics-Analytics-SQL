@@ -96,3 +96,44 @@ This project demonstrates practical SQL skills in data importing, data cleaning,
 Ananya Sonnale
 
 Aspiring Data Analyst
+
+---
+
+## SQL Analysis Results
+
+### 1. Overall Business Performance
+
+![Business Performance](01_Business_Performance.png)
+
+### 2. Delivery Status Analysis
+
+![Delivery Status](02_Delivery_Status.png)
+
+### 3. Shipping Mode Analysis
+
+![Shipping Mode Analysis](03_Shipping_Mode_Analysis.png)
+
+### 4. Regional Delivery Performance
+
+![Regional Delivery Part 1](04_Regional_Delivery_Part1.png)
+
+![Regional Delivery Part 2](05_Regional_Delivery_Part2.png)
+
+### 5. Shipping Delay Analysis
+
+![Shipping Delays](06_Shipping_Delays.png)
+
+### 6. Product Category Profitability
+
+![Category Profitability](07_Category_Profitability.png)
+
+### 7. Global Market Ranking
+
+![Market Ranking](08_Market_Ranking.png)
+
+### 8. Delivery Profitability Analysis
+
+![Delivery Profitability](09_Delivery_Profitability.png)
+
+
+
